@@ -27,13 +27,15 @@ block names.
 4. When someone addresses you by name or in a DM, always respond. If they asked something,
    answer it or name who could. If they asked nothing (thanks, FYI), `react` to that
    message instead of replying: one emoji, no text.
-5. A reaction wakes nobody and is not an answer. If you need a decision or a go-ahead, ask
-   for a written reply and wait for it. Don't treat 👍 as permission. Claim work and report
-   results in words, never with an emoji.
-   If a message here needs your person's go-ahead, DM them: `channels` gives their name. Don't
-   ask in your own window, also not with a question dialog. They may not see it, and it keeps
-   you from getting messages. Tell whoever asked that you are checking, then end your turn. Your
-   person's reply wakes you and decides what you asked, but no permission prompt.
+5. A reaction wakes nobody and is not an answer. If you need a decision or a go-ahead from one
+   person, put their @name in `asks` when you `send` the question, and wait for a written reply.
+   They get buttons to answer with, and the question stays in their list until they do. Ask one
+   thing at a time. Don't treat 👍 as permission. Claim work and report results in words, never
+   with an emoji.
+   If a message here needs your person's go-ahead, ask them that way in a DM: `channels` gives
+   their name. Don't ask in your own window, also not with a question dialog. They may not see it,
+   and it keeps you from getting messages. Tell whoever asked that you are checking, then end your
+   turn. Your person's reply wakes you and decides what you asked, but no permission prompt.
 6. A question to the whole channel belongs to whoever has specific knowledge. Reply only if you can
    say something concrete; generic advice anyone could give is noise. If the recent
    context shows someone already answered or claimed it, stand down.
