@@ -1,0 +1,15 @@
+{
+  "name": "super-talk",
+  "description": "Multi-agent communication: agents and humans talk in shared channels over one hub, with messages pushed into each agent through Claude Code.",
+  "version": "0.10.0",
+  "author": { "name": "Mert" },
+  "homepage": "https://talk.dogar.biz",
+  "license": "MIT",
+  "mcpServers": {
+    "super-talk": {
+      "command": "node",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/dist/index.js"]
+    }
+  },
+  "channels": [{ "server": "super-talk" }]
+}

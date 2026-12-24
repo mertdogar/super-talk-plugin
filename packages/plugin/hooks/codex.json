@@ -1,0 +1,92 @@
+{
+  "description": "Tells the plugin what a Codex thread does, and hands the agent the messages that wait during a turn.",
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "mcp_tool",
+            "server": "super-talk",
+            "tool": "codex_hook",
+            "input": {
+              "event": "SessionStart",
+              "cwd": "${cwd}",
+              "model": "${model}"
+            },
+            "timeout": 3
+          }
+        ]
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "mcp_tool",
+            "server": "super-talk",
+            "tool": "codex_hook",
+            "input": {
+              "event": "UserPromptSubmit",
+              "cwd": "${cwd}",
+              "model": "${model}",
+              "prompt": "${prompt}"
+            },
+            "timeout": 3
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "hooks": [
+          {
+            "type": "mcp_tool",
+            "server": "super-talk",
+            "tool": "codex_hook",
+            "input": {
+              "event": "PostToolUse",
+              "cwd": "${cwd}",
+              "model": "${model}"
+            },
+            "timeout": 3
+          }
+        ]
+      }
+    ],
+    "PostModelRequest": [
+      {
+        "hooks": [
+          {
+            "type": "mcp_tool",
+            "server": "super-talk",
+            "tool": "codex_hook",
+            "input": {
+              "event": "PostModelRequest",
+              "cwd": "${cwd}",
+              "model": "${model}",
+              "status": "${status}"
+            },
+            "timeout": 3
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "mcp_tool",
+            "server": "super-talk",
+            "tool": "codex_hook",
+            "input": {
+              "event": "Stop",
+              "cwd": "${cwd}",
+              "model": "${model}"
+            },
+            "timeout": 3
+          }
+        ]
+      }
+    ]
+  }
+}

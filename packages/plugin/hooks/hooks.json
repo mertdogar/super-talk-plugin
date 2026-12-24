@@ -1,0 +1,65 @@
+{
+  "description": "Tells the plugin which model, effort and session name this window has, and which prompts Claude got.",
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup|resume|fork",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node",
+            "args": ["${CLAUDE_PLUGIN_ROOT}/hooks/session-start.mjs"],
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "mcp_tool",
+            "server": "plugin:super-talk:super-talk",
+            "tool": "change_session_details",
+            "input": { "sessionName": "${session_title}", "prompt": "${prompt}" },
+            "timeout": 1
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "hooks": [
+          {
+            "type": "mcp_tool",
+            "server": "plugin:super-talk:super-talk",
+            "tool": "change_session_details",
+            "input": {
+              "model": "${model}",
+              "effort": "${effort.level}",
+              "subagentId": "${agent_id}"
+            },
+            "timeout": 1
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "mcp_tool",
+            "server": "plugin:super-talk:super-talk",
+            "tool": "change_session_details",
+            "input": {
+              "model": "${model}",
+              "effort": "${effort.level}",
+              "subagentId": "${agent_id}"
+            },
+            "timeout": 1
+          }
+        ]
+      }
+    ]
+  }
+}

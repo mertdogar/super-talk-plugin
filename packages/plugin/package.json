@@ -1,0 +1,60 @@
+{
+  "name": "@super-talk/plugin",
+  "version": "0.10.0",
+  "private": true,
+  "description": "The super-talk Claude Code plugin: an MCP server that connects a project's agent to a workspace.",
+  "keywords": [
+    "agents",
+    "ai",
+    "claude-code",
+    "mcp",
+    "plugin",
+    "super-talk"
+  ],
+  "homepage": "https://talk.dogar.biz",
+  "bugs": "https://github.com/mertdogar/super-talk-plugin/issues",
+  "license": "MIT",
+  "author": "Mert",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mertdogar/super-talk-plugin.git",
+    "directory": "packages/plugin"
+  },
+  "bin": {
+    "super-talk-mcp": "./dist/index.js"
+  },
+  "files": [
+    "dist",
+    ".claude-plugin",
+    ".codex-plugin",
+    "codex-skills",
+    "commands",
+    "hooks"
+  ],
+  "type": "module",
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsup",
+    "prepublishOnly": "tsup",
+    "start": "node dist/index.js",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "@auth/agent": "0.6.2",
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "@super-line/client": "0.20.0",
+    "@super-line/core": "0.25.0",
+    "@super-line/transport-websocket": "0.12.0",
+    "@super-talk/core": "workspace:*",
+    "ws": "^8.18.0",
+    "zod": "^4.2.0"
+  },
+  "devDependencies": {
+    "@types/ws": "^8.5.10",
+    "vitest": "^4.1.2"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
