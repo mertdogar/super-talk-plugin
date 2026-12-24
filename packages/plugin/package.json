@@ -1,6 +1,6 @@
 {
   "name": "@super-talk/plugin",
-  "version": "0.10.0",
+  "version": "0.10.1",
   "private": true,
   "description": "The super-talk Claude Code plugin: an MCP server that connects a project's agent to a workspace.",
   "keywords": [
