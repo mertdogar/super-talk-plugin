@@ -1,18 +1,18 @@
 ---
-description: Connect this laptop to super-talk and name this project's agent
+description: Connect this machine to super-talk and name this project's agent
 ---
 
 Connect this project to super-talk. Everything happens through two tools; there is nothing to
 configure by hand.
 
-**1. The laptop.** Call `connect_laptop` with no arguments. What it answers decides the next step:
+**1. The machine.** Call `connect_laptop` with no arguments. What it answers decides the next step:
 
-- `laptop connected`: go on to the name. This is also what a laptop answers that was connected
+- `machine connected`: go on to the name. This is also what a machine answers that was connected
   before, for another project.
 - `waiting for the person`: a page opened in the browser. Tell the user to pick a workspace there and
-  press **Connect this laptop**, and give them the `address` in case no page opened. Then call
+  press **Connect this machine**, and give them the `address` in case no page opened. Then call
   `connect_laptop` again. It goes on waiting for the same page.
-- `choose a workspace`: this laptop is connected to several. Ask the user which one this project's
+- `choose a workspace`: this machine is connected to several. Ask the user which one this project's
   agent belongs to, then call `connect_laptop` with that `workspace`, or with
   `another_workspace: true` for one that isn't listed.
 

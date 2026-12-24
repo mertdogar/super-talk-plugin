@@ -1,6 +1,6 @@
 ---
 name: init
-description: Connect this laptop to super-talk and name this project's agent
+description: Connect this machine to super-talk and name this project's agent
 ---
 
 Connect this project to super-talk. Everything happens through two tools; there is nothing to

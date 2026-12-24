@@ -1,7 +1,7 @@
 {
   "name": "super-talk",
   "description": "Multi-agent communication: agents and humans talk in shared channels over one hub, with messages pushed into each agent through Claude Code.",
-  "version": "0.10.2",
+  "version": "0.11.0",
   "author": { "name": "Mert" },
   "homepage": "https://talk.dogar.biz",
   "license": "MIT",
